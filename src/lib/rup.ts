@@ -1,20 +1,107 @@
 export const atividades = [
-  { id: "ALV_VED_CER",    nome: "Alvenaria de vedação em bloco cerâmico",  unidade: "m²", rup: 1.1   },
-  { id: "CHAP_INT",       nome: "Chapisco interno",                         unidade: "m²", rup: 0.139 },
-  { id: "CHAP_FAC",       nome: "Chapisco de fachada",                      unidade: "m²", rup: 0.274 },
-  { id: "EMB_INT",        nome: "Emboço interno para cerâmica",             unidade: "m²", rup: 0.894 },
-  { id: "REV_ARG_INT",    nome: "Reboco / massa única interna",             unidade: "m²", rup: 0.87  },
-  { id: "CONTRA",         nome: "Contrapiso",                               unidade: "m²", rup: 0.53  },
-  { id: "PISO_CER_INT",   nome: "Piso cerâmico interno",                    unidade: "m²", rup: 0.8   },
-  { id: "PISO_PORC_60",   nome: "Porcelanato 60x60",                        unidade: "m²", rup: 0.64  },
-  { id: "REV_CER_PAREDE", nome: "Revestimento cerâmico de parede",          unidade: "m²", rup: 0.949 },
-  { id: "PINT_LATEX_2D",  nome: "Pintura látex acrílica 2 demãos",          unidade: "m²", rup: 0.218 },
-  { id: "FORMA_PIL",      nome: "Forma de pilares",                         unidade: "m²", rup: 1.349 },
-  { id: "FORMA_VIGA",     nome: "Forma de vigas",                           unidade: "m²", rup: 1.548 },
-  { id: "FORMA_LAJE",     nome: "Forma de lajes",                           unidade: "m²", rup: 0.938 },
-  { id: "ARM_MONT",       nome: "Armação",                                  unidade: "kg", rup: 0.061 },
-  { id: "CONC_PIL",       nome: "Concretagem de pilares",                   unidade: "m³", rup: 1.0   },
-  { id: "CONC_VL",        nome: "Concretagem de vigas e lajes",             unidade: "m³", rup: 0.9   },
+  // PRELIMINARES
+  { id: "P001", nome: "Locação de obra",                      categoria: "Preliminares",             unidade: "m²", rup: 0.08 },
+  { id: "P002", nome: "Tapume de madeira",                    categoria: "Preliminares",             unidade: "m²", rup: 0.44 },
+  { id: "P003", nome: "Escavação manual de vala",             categoria: "Preliminares",             unidade: "m³", rup: 3.20 },
+  { id: "P004", nome: "Aterro compactado manual",             categoria: "Preliminares",             unidade: "m³", rup: 2.00 },
+  { id: "P005", nome: "Movimentação e descarte de entulhos",  categoria: "Preliminares",             unidade: "m³", rup: 0.25 },
+
+  // FUNDAÇÕES
+  { id: "F001", nome: "Forma de sapata (madeira)",            categoria: "Fundações",                unidade: "m²", rup: 1.45 },
+  { id: "F002", nome: "Armação sapata CA-50",                 categoria: "Fundações",                unidade: "kg", rup: 0.06 },
+  { id: "F003", nome: "Concretagem sapata (bomba)",           categoria: "Fundações",                unidade: "m³", rup: 1.23 },
+  { id: "F004", nome: "Viga baldrame — forma",                categoria: "Fundações",                unidade: "m²", rup: 1.60 },
+  { id: "F005", nome: "Viga baldrame — armação CA-50",        categoria: "Fundações",                unidade: "kg", rup: 0.07 },
+  { id: "F006", nome: "Viga baldrame — concretagem",          categoria: "Fundações",                unidade: "m³", rup: 1.45 },
+
+  // ESTRUTURA
+  { id: "E001", nome: "Forma de pilar (madeira reaproveitável)",   categoria: "Estrutura",           unidade: "m²", rup: 1.23 },
+  { id: "E002", nome: "Forma de viga (madeira reaproveitável)",    categoria: "Estrutura",           unidade: "m²", rup: 1.45 },
+  { id: "E003", nome: "Forma de laje (madeira + escoramento)",     categoria: "Estrutura",           unidade: "m²", rup: 0.89 },
+  { id: "E004", nome: "Armação CA-50 pilares e vigas",             categoria: "Estrutura",           unidade: "kg", rup: 0.05 },
+  { id: "E005", nome: "Armação CA-60 laje nervurada",              categoria: "Estrutura",           unidade: "kg", rup: 0.04 },
+  { id: "E006", nome: "Concretagem pilar (bomba)",                 categoria: "Estrutura",           unidade: "m³", rup: 1.78 },
+  { id: "E007", nome: "Concretagem viga (bomba)",                  categoria: "Estrutura",           unidade: "m³", rup: 1.60 },
+  { id: "E008", nome: "Concretagem laje (bomba)",                  categoria: "Estrutura",           unidade: "m³", rup: 1.33 },
+  { id: "E009", nome: "Desforma (geral)",                          categoria: "Estrutura",           unidade: "m²", rup: 0.25 },
+  { id: "E010", nome: "Laje pré-moldada (assentamento)",           categoria: "Estrutura",           unidade: "m²", rup: 0.35 },
+
+  // ALVENARIA
+  { id: "A001", nome: "Alvenaria bloco cerâmico 9cm",         categoria: "Alvenaria",               unidade: "m²", rup: 0.67 },
+  { id: "A002", nome: "Alvenaria bloco cerâmico 14cm",        categoria: "Alvenaria",               unidade: "m²", rup: 0.84 },
+  { id: "A003", nome: "Alvenaria bloco cerâmico 19cm",        categoria: "Alvenaria",               unidade: "m²", rup: 1.07 },
+  { id: "A004", nome: "Alvenaria bloco concreto 14cm",        categoria: "Alvenaria",               unidade: "m²", rup: 0.89 },
+  { id: "A005", nome: "Alvenaria bloco concreto 19cm",        categoria: "Alvenaria",               unidade: "m²", rup: 1.14 },
+  { id: "A006", nome: "Alvenaria tijolo furado 2 furos",      categoria: "Alvenaria",               unidade: "m²", rup: 0.57 },
+  { id: "A007", nome: "Verga e contraverga moldada",          categoria: "Alvenaria",               unidade: "m",  rup: 0.35 },
+
+  // REVESTIMENTO INTERNO
+  { id: "RI001", nome: "Chapisco (rolo)",                     categoria: "Revestimento Interno",    unidade: "m²", rup: 0.10 },
+  { id: "RI002", nome: "Chapisco convencional",               categoria: "Revestimento Interno",    unidade: "m²", rup: 0.15 },
+  { id: "RI003", nome: "Emboço interno",                      categoria: "Revestimento Interno",    unidade: "m²", rup: 0.50 },
+  { id: "RI004", nome: "Reboco interno",                      categoria: "Revestimento Interno",    unidade: "m²", rup: 0.55 },
+  { id: "RI005", nome: "Massa única interna",                 categoria: "Revestimento Interno",    unidade: "m²", rup: 0.64 },
+  { id: "RI006", nome: "Gesso liso — parede",                 categoria: "Revestimento Interno",    unidade: "m²", rup: 0.30 },
+  { id: "RI007", nome: "Gesso liso — teto",                   categoria: "Revestimento Interno",    unidade: "m²", rup: 0.44 },
+  { id: "RI008", nome: "Forro de gesso acartonado",           categoria: "Revestimento Interno",    unidade: "m²", rup: 0.55 },
+
+  // REVESTIMENTO EXTERNO
+  { id: "RE001", nome: "Chapisco externo",                    categoria: "Revestimento Externo",    unidade: "m²", rup: 0.18 },
+  { id: "RE002", nome: "Emboço externo taliscado",            categoria: "Revestimento Externo",    unidade: "m²", rup: 0.70 },
+  { id: "RE003", nome: "Textura acrílica (rolo)",             categoria: "Revestimento Externo",    unidade: "m²", rup: 0.20 },
+  { id: "RE004", nome: "Pastilha cerâmica 5×5cm",             categoria: "Revestimento Externo",    unidade: "m²", rup: 2.67 },
+  { id: "RE005", nome: "Revestimento cerâmico externo",       categoria: "Revestimento Externo",    unidade: "m²", rup: 1.78 },
+
+  // PISOS
+  { id: "PI001", nome: "Contrapiso desempenado",              categoria: "Pisos",                   unidade: "m²", rup: 0.44 },
+  { id: "PI002", nome: "Contrapiso sarrafeado",               categoria: "Pisos",                   unidade: "m²", rup: 0.35 },
+  { id: "PI003", nome: "Piso cerâmico até 60×60cm",           categoria: "Pisos",                   unidade: "m²", rup: 0.89 },
+  { id: "PI004", nome: "Piso porcelanato 60×60cm",            categoria: "Pisos",                   unidade: "m²", rup: 1.07 },
+  { id: "PI005", nome: "Piso porcelanato 90×90cm+",           categoria: "Pisos",                   unidade: "m²", rup: 1.45 },
+  { id: "PI006", nome: "Piso vinílico (régua)",               categoria: "Pisos",                   unidade: "m²", rup: 0.35 },
+  { id: "PI007", nome: "Rodapé cerâmico",                     categoria: "Pisos",                   unidade: "m",  rup: 0.28 },
+  { id: "PI008", nome: "Regularização com argamassa",         categoria: "Pisos",                   unidade: "m²", rup: 0.30 },
+
+  // PAREDE CERÂMICA
+  { id: "PC001", nome: "Azulejo até 30×30cm",                 categoria: "Parede Cerâmica",         unidade: "m²", rup: 1.07 },
+  { id: "PC002", nome: "Cerâmica parede 45×45cm",             categoria: "Parede Cerâmica",         unidade: "m²", rup: 1.23 },
+  { id: "PC003", nome: "Porcelanato parede 60×120cm",         categoria: "Parede Cerâmica",         unidade: "m²", rup: 1.60 },
+
+  // IMPERMEABILIZAÇÃO
+  { id: "IM001", nome: "Manta asfáltica",                     categoria: "Impermeabilização",       unidade: "m²", rup: 0.55 },
+  { id: "IM002", nome: "Cristalizante",                       categoria: "Impermeabilização",       unidade: "m²", rup: 0.25 },
+  { id: "IM003", nome: "Argamassa polimérica",                categoria: "Impermeabilização",       unidade: "m²", rup: 0.30 },
+
+  // COBERTURA
+  { id: "CB001", nome: "Estrutura de madeira (tesoura)",      categoria: "Cobertura",               unidade: "m²", rup: 0.80 },
+  { id: "CB002", nome: "Telha cerâmica",                      categoria: "Cobertura",               unidade: "m²", rup: 0.55 },
+  { id: "CB003", nome: "Telha fibrocimento ondulada",         categoria: "Cobertura",               unidade: "m²", rup: 0.30 },
+  { id: "CB004", nome: "Calha e rufo alumínio",               categoria: "Cobertura",               unidade: "m",  rup: 0.35 },
+
+  // PINTURA
+  { id: "PT001", nome: "Selador + massa PVA (2 demãos)",      categoria: "Pintura",                 unidade: "m²", rup: 0.20 },
+  { id: "PT002", nome: "Pintura PVA (2 demãos)",              categoria: "Pintura",                 unidade: "m²", rup: 0.25 },
+  { id: "PT003", nome: "Pintura látex acrílica (2 demãos)",   categoria: "Pintura",                 unidade: "m²", rup: 0.30 },
+  { id: "PT004", nome: "Pintura esmalte (2 demãos)",          categoria: "Pintura",                 unidade: "m²", rup: 0.40 },
+  { id: "PT005", nome: "Pintura epóxi (piso industrial)",     categoria: "Pintura",                 unidade: "m²", rup: 0.35 },
+
+  // INSTALAÇÕES HIDROSSANITÁRIAS
+  { id: "HI001", nome: "Tubulação PVC esgoto (ramal)",        categoria: "Inst. Hidrossanitárias",  unidade: "m",  rup: 0.55 },
+  { id: "HI002", nome: "Tubulação PVC água fria (embutida)",  categoria: "Inst. Hidrossanitárias",  unidade: "m",  rup: 0.64 },
+  { id: "HI003", nome: "Louça sanitária (instalação)",        categoria: "Inst. Hidrossanitárias",  unidade: "un", rup: 2.67 },
+  { id: "HI004", nome: "Metais — torneiras e registros",      categoria: "Inst. Hidrossanitárias",  unidade: "un", rup: 1.23 },
+
+  // INSTALAÇÕES ELÉTRICAS
+  { id: "EL001", nome: "Eletroduto embutido (roço + fixação)", categoria: "Inst. Elétricas",        unidade: "m",  rup: 0.50 },
+  { id: "EL002", nome: "Passagem de fio (fiação)",             categoria: "Inst. Elétricas",        unidade: "m",  rup: 0.15 },
+  { id: "EL003", nome: "Ponto de tomada / interruptor",        categoria: "Inst. Elétricas",        unidade: "un", rup: 1.45 },
+  { id: "EL004", nome: "Ponto de iluminação",                  categoria: "Inst. Elétricas",        unidade: "un", rup: 1.78 },
+
+  // SERVIÇOS FINAIS
+  { id: "SF001", nome: "Limpeza fina de obra",                 categoria: "Serviços Finais",        unidade: "m²", rup: 0.12 },
+  { id: "SF002", nome: "Limpeza grossa (entulho)",             categoria: "Serviços Finais",        unidade: "m²", rup: 0.18 },
+  { id: "SF003", nome: "Rejuntamento (piso e parede)",         categoria: "Serviços Finais",        unidade: "m²", rup: 0.35 },
+  { id: "SF004", nome: "Silicone (arremate geral)",            categoria: "Serviços Finais",        unidade: "m",  rup: 0.20 },
 ] as const;
 
 export type AtividadeId = typeof atividades[number]["id"];

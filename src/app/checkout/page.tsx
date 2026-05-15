@@ -23,10 +23,10 @@ function CheckoutConteudo() {
       const res = await fetch(`/api/checkout/${id}`, { method: "POST" });
       const data = await res.json();
       if (!res.ok) throw new Error(data.error ?? "Erro no pagamento");
-      router.push(`/relatorio/${id}`);
+      // data.url pode ser o link do MP Checkout Pro ou /relatorio/[id] (modo simulação)
+      window.location.href = data.url;
     } catch (e: unknown) {
       setErro(e instanceof Error ? e.message : "Erro ao processar pagamento");
-    } finally {
       setLoading(false);
     }
   }
@@ -96,8 +96,7 @@ function CheckoutConteudo() {
             </div>
           </div>
           <p className="mt-3 text-xs text-slate-400 text-center">
-            Integração com Stripe, Mercado Pago ou Pagar.me em breve.
-            Por ora, clique em confirmar para simular o pagamento.
+            Pix e cartão de crédito via Mercado Pago.
           </p>
         </div>
 

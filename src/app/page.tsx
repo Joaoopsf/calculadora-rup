@@ -100,7 +100,7 @@ export default function Home() {
         <section className="border-y border-white/10 bg-white/5 px-4 py-8">
           <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-center gap-8 text-center">
             <div>
-              <p className="text-3xl font-black text-emerald-400">16</p>
+              <p className="text-3xl font-black text-emerald-400">61</p>
               <p className="text-sm text-slate-400">atividades disponíveis</p>
             </div>
             <div className="hidden h-8 w-px bg-white/10 sm:block" />
